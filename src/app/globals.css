@@ -1,0 +1,353 @@
+@import "tailwindcss";
+
+/* ===================================================================
+   PAL DESIGN SYSTEM — Tailwind CSS v4 Configuration
+   CSS-first config using @theme inline and CSS custom properties
+   =================================================================== */
+
+/* ----- Light Mode (Default) ----- */
+:root {
+  /* Background / Surface */
+  --color-bg-app: #FCFAF7;
+  --color-bg-section: #EEF5F1;
+  --color-bg-card: #FFFFFF;
+  --color-bg-card-elevated: #F7F3EC;
+  --color-bg-input: #FAFDF9;
+  --color-bg-sidebar: #F3F8F5;
+  --color-bg-chat-user: #E8F0EB;
+  --color-bg-chat-ai: #EDF4FC;
+  --color-bg-tinted-sage: #F0F7F3;
+  --color-bg-tinted-cream: #FBF8F3;
+
+  /* Primary / Accent */
+  --color-primary: #A8C7B8;
+  --color-primary-hover: #7FA392;
+  --color-primary-soft: #D4E8DC;
+  --color-secondary: #C9DDF2;
+  --color-secondary-hover: #9DB8E8;
+  --color-accent-warm: #E7B9A8;
+  --color-accent-cool: #9DB8E8;
+
+  /* Text */
+  --color-text-primary: #2F3A36;
+  --color-text-secondary: #66736D;
+  --color-text-muted: #8A9690;
+  --color-text-inverse: #FCFAF7;
+  --color-text-heading: #2F3A36;
+  --color-text-supportive: #5A7A6B;
+
+  /* Borders */
+  --color-border-light: #E8F0EB;
+  --color-border-default: #DDE7E1;
+  --color-border-strong: #B8CFC2;
+
+  /* State colors */
+  --color-success: #8FC9A3;
+  --color-success-soft: #E5F5EB;
+  --color-warning: #E7B9A8;
+  --color-warning-soft: #FDF2EE;
+  --color-error: #C98A7A;
+  --color-error-soft: #FBF0ED;
+  --color-info: #9DB8E8;
+  --color-info-soft: #EDF4FC;
+  --color-active: #7FA392;
+  --color-disabled: #D4DDD8;
+  --color-disabled-text: #A3B0AA;
+
+  /* Mood state colors */
+  --color-mood-calm: #8FC9A3;
+  --color-mood-calm-soft: #E5F5EB;
+  --color-mood-okay: #A8C7B8;
+  --color-mood-okay-soft: #EEF5F1;
+  --color-mood-stressed: #E7B9A8;
+  --color-mood-stressed-soft: #FDF2EE;
+  --color-mood-overwhelmed: #C98A7A;
+  --color-mood-overwhelmed-soft: #FBF0ED;
+  --color-mood-hopeful: #C9DDF2;
+  --color-mood-hopeful-soft: #EDF4FC;
+  --color-mood-reflective: #B8A8C7;
+  --color-mood-reflective-soft: #F3EFF8;
+}
+
+/* ----- Dark Mode ----- */
+.dark {
+  /* Background / Surface */
+  --color-bg-app: #1A1F1C;
+  --color-bg-section: #212723;
+  --color-bg-card: #2A322D;
+  --color-bg-card-elevated: #323B35;
+  --color-bg-input: #232A26;
+  --color-bg-sidebar: #1E2420;
+  --color-bg-chat-user: #2D3830;
+  --color-bg-chat-ai: #252D38;
+  --color-bg-tinted-sage: rgba(143, 184, 163, 0.08);
+  --color-bg-tinted-cream: rgba(251, 248, 243, 0.04);
+
+  /* Primary / Accent */
+  --color-primary: #8FB8A3;
+  --color-primary-hover: #A8C7B8;
+  --color-primary-soft: rgba(143, 184, 163, 0.15);
+  --color-secondary: #8AAED4;
+  --color-secondary-hover: #9DB8E8;
+  --color-accent-warm: #D4A090;
+  --color-accent-cool: #8AAED4;
+
+  /* Text */
+  --color-text-primary: #E8EDE9;
+  --color-text-secondary: #A3B0AA;
+  --color-text-muted: #7A8A83;
+  --color-text-inverse: #1A1F1C;
+  --color-text-heading: #E8EDE9;
+  --color-text-supportive: #8FB8A3;
+
+  /* Borders */
+  --color-border-light: rgba(168, 199, 184, 0.1);
+  --color-border-default: rgba(168, 199, 184, 0.18);
+  --color-border-strong: rgba(168, 199, 184, 0.3);
+
+  /* State colors */
+  --color-success: #7AB892;
+  --color-success-soft: rgba(122, 184, 146, 0.15);
+  --color-warning: #D4A090;
+  --color-warning-soft: rgba(212, 160, 144, 0.12);
+  --color-error: #C08070;
+  --color-error-soft: rgba(192, 128, 112, 0.12);
+  --color-info: #8AAED4;
+  --color-info-soft: rgba(138, 174, 212, 0.12);
+  --color-active: #A8C7B8;
+  --color-disabled: #3A4440;
+  --color-disabled-text: #5A6660;
+
+  /* Mood state colors */
+  --color-mood-calm: #7AB892;
+  --color-mood-calm-soft: rgba(122, 184, 146, 0.12);
+  --color-mood-okay: #8FB8A3;
+  --color-mood-okay-soft: rgba(143, 184, 163, 0.12);
+  --color-mood-stressed: #D4A090;
+  --color-mood-stressed-soft: rgba(212, 160, 144, 0.12);
+  --color-mood-overwhelmed: #C08070;
+  --color-mood-overwhelmed-soft: rgba(192, 128, 112, 0.15);
+  --color-mood-hopeful: #8AAED4;
+  --color-mood-hopeful-soft: rgba(138, 174, 212, 0.12);
+  --color-mood-reflective: #A090C0;
+  --color-mood-reflective-soft: rgba(160, 144, 192, 0.12);
+}
+
+/* ===================================================================
+   Tailwind v4 Theme Registration — @theme inline
+   All design tokens registered for use as Tailwind utilities
+   =================================================================== */
+@theme inline {
+  /* Fonts */
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), "JetBrains Mono", monospace;
+
+  /* ----- Color Scales ----- */
+
+  /* Sage */
+  --color-sage-50: #F0F7F3;
+  --color-sage-100: #E8F0EB;
+  --color-sage-200: #D4E8DC;
+  --color-sage-300: #A8C7B8;
+  --color-sage-400: #8FB8A3;
+  --color-sage-500: #7FA392;
+  --color-sage-600: #6B8F7E;
+  --color-sage-700: #5A7A6B;
+  --color-sage-800: #4A6558;
+  --color-sage-900: #2F3A36;
+
+  /* Mist */
+  --color-mist-50: #F5F9FE;
+  --color-mist-100: #EDF4FC;
+  --color-mist-200: #C9DDF2;
+  --color-mist-300: #9DB8E8;
+  --color-mist-400: #8AAED4;
+  --color-mist-500: #7099C4;
+  --color-mist-600: #5A84B0;
+  --color-mist-700: #456F9C;
+  --color-mist-800: #355A82;
+  --color-mist-900: #253D58;
+
+  /* Cream */
+  --color-cream-50: #FCFAF7;
+  --color-cream-100: #FBF8F3;
+  --color-cream-200: #F7F3EC;
+  --color-cream-300: #F0EBE2;
+  --color-cream-400: #E5DFD5;
+  --color-cream-500: #D4CEC4;
+
+  /* Peach */
+  --color-peach-50: #FDF8F6;
+  --color-peach-100: #FDF2EE;
+  --color-peach-200: #F8E0D8;
+  --color-peach-300: #E7B9A8;
+  --color-peach-400: #D4A090;
+  --color-peach-500: #C98A7A;
+  --color-peach-600: #B87A6A;
+  --color-peach-700: #A56B5C;
+  --color-peach-800: #8C5A4E;
+  --color-peach-900: #6B4438;
+
+  /* Fog */
+  --color-fog-50: #F8FBF9;
+  --color-fog-100: #EEF5F1;
+  --color-fog-200: #E8F0EB;
+  --color-fog-300: #DDE7E1;
+  --color-fog-400: #B8CFC2;
+  --color-fog-500: #8A9690;
+
+  /* Semantic tokens */
+  --color-ivory: #FCFAF7;
+  --color-charcoal: #2F3A36;
+  --color-moss: #66736D;
+
+  /* ----- Semantic Surface / Text / State Colors (CSS var mapped) ----- */
+  --color-bg-app: var(--color-bg-app);
+  --color-bg-section: var(--color-bg-section);
+  --color-bg-card: var(--color-bg-card);
+  --color-bg-card-elevated: var(--color-bg-card-elevated);
+  --color-bg-input: var(--color-bg-input);
+  --color-bg-sidebar: var(--color-bg-sidebar);
+  --color-bg-chat-user: var(--color-bg-chat-user);
+  --color-bg-chat-ai: var(--color-bg-chat-ai);
+  --color-bg-tinted-sage: var(--color-bg-tinted-sage);
+  --color-bg-tinted-cream: var(--color-bg-tinted-cream);
+
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-soft: var(--color-primary-soft);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-hover: var(--color-secondary-hover);
+  --color-accent-warm: var(--color-accent-warm);
+  --color-accent-cool: var(--color-accent-cool);
+
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-muted: var(--color-text-muted);
+  --color-text-inverse: var(--color-text-inverse);
+  --color-text-heading: var(--color-text-heading);
+  --color-text-supportive: var(--color-text-supportive);
+
+  --color-border-light: var(--color-border-light);
+  --color-border-default: var(--color-border-default);
+  --color-border-strong: var(--color-border-strong);
+
+  --color-success: var(--color-success);
+  --color-success-soft: var(--color-success-soft);
+  --color-warning: var(--color-warning);
+  --color-warning-soft: var(--color-warning-soft);
+  --color-error: var(--color-error);
+  --color-error-soft: var(--color-error-soft);
+  --color-info: var(--color-info);
+  --color-info-soft: var(--color-info-soft);
+  --color-active: var(--color-active);
+  --color-disabled: var(--color-disabled);
+  --color-disabled-text: var(--color-disabled-text);
+
+  /* Mood state colors */
+  --color-mood-calm: var(--color-mood-calm);
+  --color-mood-calm-soft: var(--color-mood-calm-soft);
+  --color-mood-okay: var(--color-mood-okay);
+  --color-mood-okay-soft: var(--color-mood-okay-soft);
+  --color-mood-stressed: var(--color-mood-stressed);
+  --color-mood-stressed-soft: var(--color-mood-stressed-soft);
+  --color-mood-overwhelmed: var(--color-mood-overwhelmed);
+  --color-mood-overwhelmed-soft: var(--color-mood-overwhelmed-soft);
+  --color-mood-hopeful: var(--color-mood-hopeful);
+  --color-mood-hopeful-soft: var(--color-mood-hopeful-soft);
+  --color-mood-reflective: var(--color-mood-reflective);
+  --color-mood-reflective-soft: var(--color-mood-reflective-soft);
+
+  /* ----- Border Radius ----- */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 9999px;
+
+  /* ----- Shadows ----- */
+  --shadow-card: 0 2px 12px rgba(47, 58, 54, 0.04);
+  --shadow-card-elevated: 0 4px 20px rgba(47, 58, 54, 0.06);
+  --shadow-crisis: 0 4px 16px rgba(201, 138, 122, 0.12);
+  --shadow-nav: 0 1px 8px rgba(47, 58, 54, 0.05);
+  --shadow-dark-card: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ===================================================================
+   Dark Mode Variant (Tailwind v4 class-based)
+   =================================================================== */
+@variant dark (&:where(.dark, .dark *));
+
+/* ===================================================================
+   Base Styles
+   =================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-outfit), system-ui, sans-serif;
+  background-color: var(--color-bg-app);
+  color: var(--color-text-primary);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Selection styling */
+::selection {
+  background-color: #D4E8DC;
+  color: #2F3A36;
+}
+
+.dark ::selection {
+  background-color: rgba(143, 184, 163, 0.3);
+  color: #E8EDE9;
+}
+
+/* Focus ring utility */
+*:focus-visible {
+  outline: 2px solid rgba(157, 184, 232, 0.5);
+  outline-offset: 2px;
+}
+
+/* Mood slider thumb styling */
+.mood-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 2px solid var(--color-primary-hover);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.mood-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+.mood-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: 2px solid var(--color-primary-hover);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.mood-slider::-moz-range-thumb:hover {
+  transform: scale(1.2);
+}
+
+/* Typing indicator dot pulse animation */
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
